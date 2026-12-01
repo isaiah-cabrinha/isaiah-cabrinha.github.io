@@ -1,0 +1,51 @@
+---
+title: "Reading Statistics Like a Detective"
+author: "Isaiah Cabrinha"
+date: "2026-11-30"
+categories: [book report, statistics, data science]
+description: "Reflections on Tim Harford's The Data Detective and what it means for working with data."
+---
+
+In *The Data Detective*, Tim Harford argues that statistics can save lives, yet many people refuse to look at a statistical report at all because they're afraid of being tricked or lied to. Harford argues that this kind of dismissal is even worse than being fooled. Giving up on the truth, whether because we're afraid to look or because it feels like too much effort, may be exactly what a company or program wants, since it leaves us unable to act or decide for ourselves. His main points are that our emotions, political views, and biases can warp how we see and interpret data; that those same views shape what data gets gathered and what gets ignored or concealed; and that statistics show us what we can't see any other way, so the difference between good and bad statistics can be the difference between life and death. In his words, "without statistics it's impossible to tell the truth" (pp. 26–27). I believe this is important for data analysts to understand, both when we create reports for the public and when we use the tools we've learned to separate truth from misleading claims in the statistics we see online.
+
+## Search Your Feelings
+
+Harford explains how our beliefs and feelings about a topic greatly affect the way we interpret data. The more we learn about the details of a report that feels good to us, the less willing we are to consider the opposing side. He recommends that when a statistic or story makes us feel strongly, whether negatively or positively, we pause, notice how we're feeling and why, and only then continue taking in the information.
+
+One of Harford's examples is Han van Meegeren, a forger who fooled a famous art critic by giving him what he wanted to believe. The critic was taken in because he wanted the painting to be a genuine work by the artist he had dedicated his life to studying. Harford also describes a study in which women who drank coffee were shown research about its negative health effects; because they were coffee drinkers themselves, they were less willing to accept it. These examples show how easily people convince themselves that something is true. Psychologists call this "motivated reasoning": thinking through a topic with the goal, conscious or unconscious, of reaching a particular conclusion.
+
+We as data analysts need to watch for this in ourselves. We need to report data honestly. If our analysis contradicts what we previously believed, we need to accept that and report it truthfully, rather than redoing the analysis until we get a result we like or one that matches what we already believe.
+
+An example I had of this is when I did a report on the survey responses for the Office of Belonging. I was really excited about this work and I really wanted to find clear-cut results that I could report to my supervisor. When I did the analysis I realized that because the response count was so low, the data really couldn't tell us anything informative. I was honest in what I recognized, and wrote it down in my report, even though I was disappointed that I had to include it.
+
+## Personal Experience and a Missing Bayesian Link
+
+Harford points out that our personal experiences, what we see with our own eyes, can differ greatly from the statistics we hear. He contrasts the "worm's-eye view" of personal experience with the "bird's-eye view" that statistics offer, and argues that both matter. He warns against being fooled by events that just happen to occur close together in time. One example is the common misconception that vaccines cause autism: autism is often diagnosed around the same ages when young children visit the doctor for vaccinations, but that correlation is not causation (pp. 57–59).
+
+He also argues that the media skews our perceptions by covering rare events so heavily that we start to think of them as common. I know that many people fear shark attacks when swimming in the ocean, for example, even though attacks are extremely rare. Harford also calls for a balance between "slow statistics," careful analytical evidence, and "fast statistics," quick and easily understood numbers like percentages and counts. Slow statistics provide the evidence, while fast statistics make us feel something, which also matters. As Harford says, "if we understand only the statistics, we understand little" (p. 67).
+
+This is where I think Bayesian statistics fits in, even though Harford never mentions it. I don't think it's realistic to remove all bias and emotion from the data we analyze. Bayesian methods offer a structured way to combine prior experience with new data, giving the worm's-eye and bird's-eye views a formal way to work together.
+
+## Define Your Terms
+
+Harford encourages us to look into what a statistic actually means: what it's counting and how its claims are defined. The way a statistic is presented can let our emotions override the logic behind the claim, so we need to pay close attention to how researchers define their terms. For example, Harford discusses the claim that violent video games make children more violent, and asks what counts as a violent video game. Is Pac-Man violent because he eats sentient creatures? And how was violence itself defined (pp. 72–73)? In another example, many people assume that mass shootings make up most gun deaths, when in reality most gun deaths are suicides (pp. 74–76). As Harford puts it, "our confusion often lies less in numbers than in words" (p. 84).
+
+As data analysts, we need to make our reports clear and specific, defining each term and each number tied to it, so that people can't mistake what our findings mean.
+
+In a Bayesian report I did to forecast fashion trends, I grouped mainstream clothing brands into three tiers, high, medium, and low, to compare how likely each tier was to be considered trending. I defined the tiers by price, by how well known each brand was, and by whether it was fast fashion. In the report, I admitted that I didn’t have enough evidence to support these groupings; they were based purely on what I knew about clothing and the brands. After reading Harford, I’d spell out exactly how each brand was assigned to a tier, so readers could see the criteria and judge the categories for themselves.
+
+## What I'm Carrying Forward
+
+This book has made me want to look into the statistics behind claims I see online, rather than shying away from the work it takes to find out whether something is true. I also plan to define the terms in my reports more specifically, explaining the reasoning behind each definition so readers can judge for themselves whether my choices were fair. Finally, I want to pay more attention to my emotions when I read or hear a statistic. I've never noticed how I react to a number before, and I think that has held back my learning.
+
+## Where I Push Back
+
+In the chapters I've discussed, Harford leans heavily on politically charged topics like vaccines and gun deaths. I would have liked more examples from business or everyday life; he includes a few studies outside politics, but far fewer than political ones. That said, I understand why he relies on them. In my own experience, I've seen many people latch onto a misleading statistic, and it fuels a political argument that could have been avoided if they had looked at the whole picture. I'd also return to my point about Bayesian statistics: Bayesian methods could bridge Harford's worm's-eye and bird's-eye views by blending experience and data, yet he never mentions them.
+
+## Final Thoughts
+
+My biggest takeaway from this book is how important it is to be truthful and as unbiased as possible when doing analysis and writing data reports. It's easy to mislead with statistics, especially since many people won't take the time to look into how a statistic was calculated in the first place. By holding myself to ethical data principles, I hope to make the world a little better, one statistic at a time.
+
+## References
+
+Harford, T. (2021). *The Data Detective: Ten Easy Rules to Make Sense of Statistics*. Riverhead Books.
