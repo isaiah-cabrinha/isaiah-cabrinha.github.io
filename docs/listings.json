@@ -1,14 +1,16 @@
 [
   {
-    "listing": "/blogs.html",
+    "listing": "/index.html",
     "items": [
+      "/posts/data-detective.html",
       "/posts/utah-birds-blog.html",
       "/posts/f1-positions/f1.html"
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/blogs.html",
     "items": [
+      "/posts/data-detective.html",
       "/posts/utah-birds-blog.html",
       "/posts/f1-positions/f1.html"
     ]
